@@ -67,7 +67,7 @@ We have three primary buildup routes.
 
 *Objective: Progress centrally while maintaining access to the wide players.*
 
-![With the centre blocked, the right CM receives from the CB and plays out to the RB, who finds the wide ST.](boards/2c-central.svg)
+![The right CM plays out to the RB, who finds the right ST out wide. The CAM fills the space the ST vacated to offer a pass inside.](boards/2c-central.svg)
 
 1. CB finds a CM.
 2. CM attempts to progress centrally.
@@ -106,7 +106,7 @@ Do not cross simply because the ball is in a wide position.
 
 *Objective: Break defensive pressure and create space on the opposite side.*
 
-![The left ST plays back to the near CM. Both CMs spread out, rotating the ball through the CDM to release the opposite ST.](boards/3b-rotation.svg)
+![The left ST plays back to the near CM. The ball travels through the CDM to the right CM, who finds the advancing RB while the right ST stays inside.](boards/3b-rotation.svg)
 
 When the ball gets stuck:
 
@@ -126,7 +126,7 @@ A full rotation is the priority, not forcing a forward pass immediately.
 
 *Objective: Exploit space behind the defensive line and create second-ball opportunities.*
 
-![The left CM plays over the back line for the opposite ST’s diagonal run. The CAM and right CM close in on the shaded second-ball area.](boards/3c-diagonal.svg)
+![Both fullbacks push high, with the RB furthest forward. The left CM finds the opposite ST’s diagonal run while the CAM and right CM cover the second ball.](boards/3c-diagonal.svg)
 
 Whenever a midfielder has the ball and sufficient space:
 
@@ -252,7 +252,7 @@ The STs have different responsibilities depending on the ball's position.
 
 The objective is to remain compact centrally and force the opponent towards the sides.
 
-![The midfield three screen the back four with the CAM ahead. As the opponent plays wide, the ballside ST moves out to offer a counterattacking outlet.](boards/5a-compact.svg)
+![The team defends deep in our half. The CAM drops closer to the midfield three as the opponent plays wide, and the ballside ST moves out to offer a counterattacking outlet.](boards/5a-compact.svg)
 
 *CDM:*
 - Strictly protects the CBs.
