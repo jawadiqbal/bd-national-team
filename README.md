@@ -61,6 +61,8 @@ We have three primary buildup routes.
    - Find a fullback in an advanced position.
 3. If runners are available, prioritize forward progression.
 
+![The right CB finds the CDM as the right ST moves inside. The RB sprints up the touchline to receive the CDM’s diagonal pass in the final third.](boards/2b-overlap.svg)
+
 ### C. Central buildup via CMs
 
 *Objective: Progress centrally while maintaining access to the wide players.*
