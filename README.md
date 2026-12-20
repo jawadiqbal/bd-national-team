@@ -32,9 +32,13 @@ The system relies on asymmetric fullback positioning. One side will often be ove
 
 We have three primary buildup routes.
 
+**Reading the boards:** We’re in red and attack to the right. Yellow arrows trace the ball, dashed white arrows show runs, and shaded areas highlight key spaces. Each play loops. With reduced motion enabled, the full pattern stays visible.
+
 ### A. Wide buildup
 
 *Objective: Use the fullback to find the wide ST and create attacking opportunities.*
+
+![The left CB plays to the LB, who finds the ST on the touchline. The CAM takes the striker’s place inside.](boards/2a-wide.svg)
 
 1. When the central area is crowded, pass the ball to the fullback.
 2. Fullback looks for the ST hugging the touchline.
@@ -48,6 +52,8 @@ We have three primary buildup routes.
 
 *Objective: Progress through the middle or switch play quickly.*
 
+![The right CB finds the CDM, who switches diagonally to the wide left ST while the other ST runs through the middle.](boards/2b-pivot.svg)
+
 1. CBs look to find the CDM.
 2. CDM assesses the available options:
    - Progress centrally.
@@ -58,6 +64,8 @@ We have three primary buildup routes.
 ### C. Central buildup via CMs
 
 *Objective: Progress centrally while maintaining access to the wide players.*
+
+![With the centre blocked, the right CM receives from the CB and plays out to the RB, who finds the wide ST.](boards/2c-central.svg)
 
 1. CB finds a CM.
 2. CM attempts to progress centrally.
@@ -74,6 +82,8 @@ There are three main attacking methods.
 ### A. Crossing
 
 *Crossing responsibilities: CM or fullback, depending on who has the better position.*
+
+![The LB crosses from space to the tall ST at the far post. The ST knocks the ball back for the arriving CAM to finish first time.](boards/3a-cross.svg)
 
 Crossing triggers:
 
@@ -94,6 +104,8 @@ Do not cross simply because the ball is in a wide position.
 
 *Objective: Break defensive pressure and create space on the opposite side.*
 
+![The left ST plays back to the near CM. Both CMs spread out, rotating the ball through the CDM to release the opposite ST.](boards/3b-rotation.svg)
+
 When the ball gets stuck:
 
 1. CMs move into free, slightly wider positions behind the ST/fullback.
@@ -111,6 +123,8 @@ A full rotation is the priority, not forcing a forward pass immediately.
 ### C. Long balls and diagonal runs
 
 *Objective: Exploit space behind the defensive line and create second-ball opportunities.*
+
+![The left CM plays over the back line for the opposite ST’s diagonal run. The CAM and right CM close in on the shaded second-ball area.](boards/3c-diagonal.svg)
 
 Whenever a midfielder has the ball and sufficient space:
 
@@ -236,6 +250,8 @@ The STs have different responsibilities depending on the ball's position.
 
 The objective is to remain compact centrally and force the opponent towards the sides.
 
+![The midfield three screen the back four with the CAM ahead. As the opponent plays wide, the ballside ST moves out to offer a counterattacking outlet.](boards/5a-compact.svg)
+
 *CDM:*
 - Strictly protects the CBs.
 - Does not unnecessarily chase the ball.
@@ -255,6 +271,8 @@ The objective is to remain compact centrally and force the opponent towards the 
 
 CBs must be disciplined.
 
+![A pass behind the LB pulls the left CB wide. The CDM drops between the CBs to cover the gap in front of goal.](boards/5b-cover.svg)
+
 - Avoid hyper-aggressive defending.
 - Do not step up too early.
 - Do not move wider than the penalty-box line unless the opponent's ball carrier has limited options.
@@ -271,6 +289,8 @@ CBs must be disciplined.
 ### A. Basic pressing: Mid-block
 
 The defensive approach should resemble a 3-5-2 defensive philosophy in terms of central protection and compactness.
+
+![The opponent’s pass towards the touchline triggers both STs, the CAM and both CMs to shift across and trap the ball. The CDM stays in front of the CBs.](boards/6a-mid-block.svg)
 
 *Initial positioning:*
 
@@ -292,6 +312,8 @@ The objective is to remain compact centrally and press aggressively only when th
 ### B. High press
 
 The high press should adapt to the opponent's formation.
+
+![Against a 3-5-2, the CAM steps between the two STs and the STs split to mark the outside CBs, forming a 4-3-3 press.](boards/6b-high-press.svg)
 
 - Use man-to-man assignments whenever possible.
 - Against a 3-5-2, transition into a 4-3-3 pressing shape.
